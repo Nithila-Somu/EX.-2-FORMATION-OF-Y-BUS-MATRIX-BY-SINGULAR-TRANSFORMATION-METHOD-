@@ -62,4 +62,8 @@ a'
 a'*y*a
 ```
 # OUTPUT:
+<img width="946" height="657" alt="image" src="https://github.com/user-attachments/assets/2f69132d-1d9d-4dd2-85cf-ced6c1edf33b" />
+<img width="1157" height="553" alt="image" src="https://github.com/user-attachments/assets/a2ab6f9a-e613-4554-8f5f-0d153c9bf71b" />
+
 # RESULT:
+The bus admittance matrix for the given power system network by singular transformation method is programmed and obtained.
